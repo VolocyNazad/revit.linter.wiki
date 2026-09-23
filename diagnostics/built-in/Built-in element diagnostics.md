@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Встроенные проверки элементов|Русский]]
+> Language: **English** · [[Русский|Встроенные проверки элементов]]
 
 | ID           | Description                                                                                     | Level      | Example message                                                                     |
 | :----------- | :---------------------------------------------------------------------------------------------- | :--------- | :---------------------------------------------------------------------------------- |
@@ -28,4 +28,4 @@ lang: en
 
 ---
 
-See [[Diagnostic severity|severity levels]] for the meaning of each result level.
+See [[severity levels|Diagnostic severity]] for the meaning of each result level.

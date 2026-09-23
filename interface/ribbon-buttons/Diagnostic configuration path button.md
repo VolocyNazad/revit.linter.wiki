@@ -2,6 +2,6 @@
 lang: en
 ---
 
-> Language: **English** · [[Кнопка папки конфигурации|Русский]]
+> Language: **English** · [[Русский|Кнопка папки конфигурации]]
 
 Opens the folder where diagnostic configuration files are located.

@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Панель результатов диагностики|Русский]]
+> Language: **English** · [[Русский|Панель результатов диагностики]]
 
 Panel with the results of running diagnostics
 

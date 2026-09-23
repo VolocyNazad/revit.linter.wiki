@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Подстановки сообщений|Русский]]
+> Language: **English** · [[Русский|Подстановки сообщений]]
 
 The following placeholders can be used in message templates:
 

@@ -7,7 +7,7 @@ tags:
 lang: en
 ---
 
-> Language: **English** · [[Функции формул|Русский]]
+> Language: **English** · [[Русский|Функции формул]]
 
 These functions are available in document and element formulas: `takeDocument`, `check`, `groupBy`, and also `take` in the project parameter diagnostics module.
 
@@ -80,4 +80,4 @@ now('yyyy-MM-dd')
 'Checked: ' + now('dd.MM.yyyy HH:mm')
 ```
 
-Formula usage: [[User diagnostics|user diagnostics]], [[Collision diagnostics|collision diagnostics]], [[Project parameter diagnostics|project parameter diagnostics]]. See also: [[Formula syntax|Syntax]], [[Formula Revit|Revit objects]].
+Formula usage: [[user diagnostics|User diagnostics]], [[collision diagnostics|Collision diagnostics]], [[project parameter diagnostics|Project parameter diagnostics]]. See also: [[Syntax|Formula syntax]], [[Revit objects|Formula Revit]].

@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Устаревшие проверки|Русский]]
+> Language: **English** · [[Русский|Устаревшие проверки]]
 
 Sometimes a diagnostic becomes obsolete. For such cases, a mechanism is provided to allow a smooth transition.
 If a diagnostic is obsolete, it is marked accordingly — that is, its `IsObsolete` parameter is set to `true`.

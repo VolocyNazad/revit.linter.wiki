@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Путь к конфигурации|Русский]]
+> Language: **English** · [[Русский|Путь к конфигурации]]
 
 `{Disk}:\Users\{UserName}\Documents\Revit Linter\{RevitVersion}`
 

@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Панель диагностики|Русский]]
+> Language: **English** · [[Русский|Панель диагностики]]
 
 Panel with the list of all available diagnostics.
 

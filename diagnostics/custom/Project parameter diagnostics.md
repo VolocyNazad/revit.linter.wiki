@@ -2,9 +2,9 @@
 lang: en
 ---
 
-> Language: **English** · [[Проверки параметров проекта|Русский]]
+> Language: **English** · [[Русский|Проверки параметров проекта]]
 
-The list and behavior of diagnostics is defined through a configuration file with a `.yaml` extension, which in turn must be located at the [[Diagnostic configuration path convention|path]] specified by the convention. The file must be named `parameter-element.config.yaml`.
+The list and behavior of diagnostics is defined through a configuration file with a `.yaml` extension, which in turn must be located at the [[path|Diagnostic configuration path convention]] specified by the convention. The file must be named `parameter-element.config.yaml`.
 
 Ready-made file: [parameter-element.config.yaml](../../examples/configuration/parameter-element.config.yaml).
 
@@ -49,11 +49,11 @@ Ready-made file: [parameter-element.config.yaml](../../examples/configuration/pa
 | `code`                | string           | `string`            | `-`                              | Unique identifier of the diagnostic                                                                                     |
 | `description`         | string           | `string`            | `-`                              | Description of the diagnostic                                                                                                     |
 | `message`             | string           | `string`            | `-`                              | Error message template. Available variables: `{documentTitle}`, `{details}`, `{duration}`                        |
-| `severity`            | enum     | `string`            | `-`                              | [[Diagnostic severity\|Severity level]] <br>(default: `Message`) (optional)                           |
-| `isObsolete`          | boolean | `bool`              | `-`                              | [[Obsolete diagnostic\|Whether the diagnostic is obsolete]] (default: `false`) (optional)                                |
-| `obsoleteDescription` | string           | `string`            | `-`                              | [[Obsolete diagnostic\|Description of the reason for obsolescence]] (shown when `isObsolete: true`) (optional) |
+| `severity`            | enum     | `string`            | `-`                              | [[Severity level|Diagnostic severity]] <br>(default: `Message`) (optional)                           |
+| `isObsolete`          | boolean | `bool`              | `-`                              | [[Whether the diagnostic is obsolete|Obsolete diagnostic]] (default: `false`) (optional)                                |
+| `obsoleteDescription` | string           | `string`            | `-`                              | [[Description of the reason for obsolescence|Obsolete diagnostic]] (shown when `isObsolete: true`) (optional) |
 | `isActive`            | boolean | `bool`              | `-`                              | Whether the diagnostic is active (default: `true`) (optional)                                                           |
-| `take`                | string           | `string`            | `bool`                           | Document filtering [[syntax/Formula syntax\|formula]]                                                              |
+| `take`                | string           | `string`            | `bool`                           | Document filtering [[formula|Formula syntax]]                                                              |
 | `parameters`          | list           | `array`             | `-`                              | The list of project parameters to check                                                                                |
 
 ---

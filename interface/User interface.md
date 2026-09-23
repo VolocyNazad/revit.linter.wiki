@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Интерфейс|Русский]]
+> Language: **English** · [[Русский|Интерфейс]]
 
 Revit Linter uses dockable panels for configuration and results, and ribbon buttons for showing those panels or opening configuration files.
 
@@ -12,4 +12,4 @@ Revit Linter uses dockable panels for configuration and results, and ribbon butt
 ![Схема взаимодействия с интерфейсом](../assets/diagrams/interaction-scheme.svg)
 
 
-[[Documentation|← Documentation]]
+[[← Documentation|Documentation]]

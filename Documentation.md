@@ -9,41 +9,41 @@ aliases:
 
 ***
 
-> Language: **English** · \[\[Документация|Русский]]
+> Language: **English** · \[\[Русский|Документация]]
 
 ## Getting started
 
 *   \[\[Installation|Installation]]
 *   \[\[Quick start|Quick start]]
-*   \[\[Diagnostic configuration path convention|Configuration folders]]
+*   \[\[Configuration folders|Diagnostic configuration path convention]]
 
 ## Configure diagnostics
 
 *   \[\[Diagnostics overview|Diagnostics overview]]
-*   \[\[Diagnostic modules|Available modules]]
-*   \[\[Diagnostic parameters|Common parameters]]
+*   \[\[Available modules|Diagnostic modules]]
+*   \[\[Common parameters|Diagnostic parameters]]
 *   \[\[User diagnostics|User diagnostics]]
 *   \[\[Collision diagnostics|Collision diagnostics]]
 *   \[\[Project parameter diagnostics|Project parameter diagnostics]]
 
 ## Formula reference
 
-*   \[\[Formula syntax|Values, operators, and precedence]]
-*   \[\[Formula functions|General-purpose functions]]
-*   \[\[Formula Revit|Revit objects and element filters]]
+*   \[\[Values, operators, and precedence|Formula syntax]]
+*   \[\[General-purpose functions|Formula functions]]
+*   \[\[Revit objects and element filters|Formula Revit]]
 
 ## Interface and results
 
 *   \[\[User interface|User interface]]
-*   \[\[Diagnostics pane|Diagnostics list]]
-*   \[\[Diagnostic reports pane|Diagnostic results]]
-*   \[\[Fix reports pane|Fix results]]
+*   \[\[Diagnostics list|Diagnostics pane]]
+*   \[\[Diagnostic results|Diagnostic reports pane]]
+*   \[\[Fix results|Fix reports pane]]
 
 ## Related reference
 
-*   \[\[Diagnostic types by target|Diagnostic target types]]
-*   \[\[Diagnostic severity|Severity levels]]
-*   \[\[Diagnostic message placeholders|Message placeholders]]
-*   \[\[Obsolete diagnostic|Obsolete diagnostics]]
+*   \[\[Diagnostic target types|Diagnostic types by target]]
+*   \[\[Severity levels|Diagnostic severity]]
+*   \[\[Message placeholders|Diagnostic message placeholders]]
+*   \[\[Obsolete diagnostics|Obsolete diagnostic]]
 
-\[\[Home|← Home]]
+\[\[← Home|Home]]

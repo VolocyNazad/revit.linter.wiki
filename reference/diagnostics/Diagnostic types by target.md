@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Типы объектов проверки|Русский]]
+> Language: **English** · [[Русский|Типы объектов проверки]]
 
 Each diagnostic targets the inspection of a specific type of object. Two types of diagnostics are available:
 

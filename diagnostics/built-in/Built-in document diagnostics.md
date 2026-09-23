@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Встроенные проверки документа|Русский]]
+> Language: **English** · [[Русский|Встроенные проверки документа]]
 
 **Identifier convention:** `DOC` — diagnostics related to the document as a whole.
 
@@ -12,4 +12,4 @@ lang: en
 
 ---
 
-See [[Diagnostic severity|severity levels]] for the meaning of each result level.
+See [[severity levels|Diagnostic severity]] for the meaning of each result level.

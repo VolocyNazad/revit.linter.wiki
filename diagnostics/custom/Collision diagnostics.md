@@ -2,9 +2,9 @@
 lang: en
 ---
 
-> Language: **English** · [[Проверки коллизий|Русский]]
+> Language: **English** · [[Русский|Проверки коллизий]]
 
-The list and behavior of diagnostics is defined through a configuration file with a `.yaml` extension, which in turn must be located at the [[Diagnostic configuration path convention|path]] specified by the convention. The file must be named `collision.config.yaml`.
+The list and behavior of diagnostics is defined through a configuration file with a `.yaml` extension, which in turn must be located at the [[path|Diagnostic configuration path convention]] specified by the convention. The file must be named `collision.config.yaml`.
 
 Ready-made file: [collision.config.yaml](../../examples/configuration/collision.config.yaml).
 
@@ -34,14 +34,14 @@ Ready-made file: [collision.config.yaml](../../examples/configuration/collision.
 | `code`                | string          | `string`            | `-`                              | Unique identifier of the diagnostic                                                                                                                        |
 | `description`         | string          | `string`            | `-`                              | Description of the diagnostic                                                                                                                                        |
 | `message`             | string          | `string`            | `-`                              | Error message template. Available variables: `{elementName}`, `{elementId}`, `{intersection.elementName}`, `{intersection.elementId}`, `{duration}` |
-| `severity`            | enum    | `string`            | `-`                              | [[Diagnostic severity\|Severity level]] (default: `Message`) (optional)                                                                  |
+| `severity`            | enum    | `string`            | `-`                              | [[Severity level|Diagnostic severity]] (default: `Message`) (optional)                                                                  |
 | `isActive`            | boolean | `bool`              | `-`                              | Whether the diagnostic is active (default: `true`) (optional)                                                                                              |
-| `isObsolete`          | boolean | `bool`              | `-`                              | [[Obsolete diagnostic\|Whether the diagnostic is obsolete]] (default: `false`) (optional)                                                                   |
-| `obsoleteDescription` | string          | `string`            | `-`                              | [[Obsolete diagnostic\|Description of the reason for obsolescence]] (shown when `isObsolete: true`) (optional)                                    |
-| `takeDocument`        | string          | `string`            | `bool`                           | Document filtering [[syntax/Formula syntax\|formula]]                                                                                                 |
-| `take`                | string          | `string`            | `ElementFilter`                  | [[syntax/Formula Revit\|Formula]] selecting the first group of elements to check for collisions                                                                   |
-| `andTake`             | string          | `string`            | `ElementFilter`                  | [[syntax/Formula Revit\|Formula]] selecting the second group of elements against which intersections are checked                                                      |
-| `groupBy`             | string          | `string`            | `object`                         | Element [[syntax/Formula Revit\|grouping formula]]. Collision detection runs within groups                                                         |
+| `isObsolete`          | boolean | `bool`              | `-`                              | [[Whether the diagnostic is obsolete|Obsolete diagnostic]] (default: `false`) (optional)                                                                   |
+| `obsoleteDescription` | string          | `string`            | `-`                              | [[Description of the reason for obsolescence|Obsolete diagnostic]] (shown when `isObsolete: true`) (optional)                                    |
+| `takeDocument`        | string          | `string`            | `bool`                           | Document filtering [[formula|Formula syntax]]                                                                                                 |
+| `take`                | string          | `string`            | `ElementFilter`                  | [[Formula|Formula Revit]] selecting the first group of elements to check for collisions                                                                   |
+| `andTake`             | string          | `string`            | `ElementFilter`                  | [[Formula|Formula Revit]] selecting the second group of elements against which intersections are checked                                                      |
+| `groupBy`             | string          | `string`            | `object`                         | Element [[grouping formula|Formula Revit]]. Collision detection runs within groups                                                         |
 
 ---
 

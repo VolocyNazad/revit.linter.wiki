@@ -2,6 +2,6 @@
 lang: en
 ---
 
-> Language: **English** · [[Кнопка панели диагностики|Русский]]
+> Language: **English** · [[Русский|Кнопка панели диагностики]]
 
-Shows or hides the [[Diagnostics pane|Diagnostics list]] panel.
+Shows or hides the [[Diagnostics list|Diagnostics pane]] panel.

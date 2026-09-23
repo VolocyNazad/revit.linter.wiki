@@ -16,26 +16,26 @@ Revit Linter helps designers and BIM teams find model problems before they affec
 
 ## Start here
 
-1.  \[\[Installation|Install Revit Linter]].
-2.  Follow the \[\[Quick start|quick start]] to run the first check.
-3.  Open \[\[Diagnostics pane|Diagnostics]] to choose which checks are active.
-4.  Review findings in \[\[Diagnostic reports pane|Diagnostic results]].
+1.  \[\[Install Revit Linter|Installation]].
+2.  Follow the \[\[quick start|Quick start]] to run the first check.
+3.  Open \[\[Diagnostics|Diagnostics pane]] to choose which checks are active.
+4.  Review findings in \[\[Diagnostic results|Diagnostic reports pane]].
 
 ## Common tasks
 
-*   \[\[Diagnostic configuration path button|Open the configuration folder]]
-*   \[\[User diagnostics|Create a custom diagnostic]]
-*   \[\[Collision diagnostics|Configure collision checks]]
-*   \[\[Project parameter diagnostics|Configure project parameter checks]]
-*   \[\[Formula syntax|Write a formula]]
-*   \[\[Diagnostic message placeholders|Format a diagnostic message]]
+*   \[\[Open the configuration folder|Diagnostic configuration path button]]
+*   \[\[Create a custom diagnostic|User diagnostics]]
+*   \[\[Configure collision checks|Collision diagnostics]]
+*   \[\[Configure project parameter checks|Project parameter diagnostics]]
+*   \[\[Write a formula|Formula syntax]]
+*   \[\[Format a diagnostic message|Diagnostic message placeholders]]
 
 ## Reference
 
-*   \[\[Documentation|Documentation index]]
+*   \[\[Documentation index|Documentation]]
 *   \[\[Diagnostic modules|Diagnostic modules]]
 *   \[\[Diagnostic parameters|Diagnostic parameters]]
-*   \[\[Diagnostic severity|Severity levels]]
+*   \[\[Severity levels|Diagnostic severity]]
 *   \[\[User interface|User interface]]
 
-\[\[Home|← Choose language]]
+\[\[← Choose language|Home]]

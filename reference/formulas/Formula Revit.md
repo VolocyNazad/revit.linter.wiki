@@ -9,7 +9,7 @@ tags:
 lang: en
 ---
 
-> Language: **English** · [[Объекты Revit в формулах|Русский]]
+> Language: **English** · [[Русский|Объекты Revit в формулах]]
 
 ## Properties and methods
 
@@ -88,4 +88,4 @@ instance and (class('Wall') or class('Floor'))
 > [!warning]
 > Filtering formulas use the words `and` and `or`. Logical formulas in `takeDocument` and `check` use the symbols `&` and `|`.
 
-Formula usage: [[User diagnostics|user diagnostics]], [[Collision diagnostics|collision diagnostics]], [[Project parameter diagnostics|project parameter diagnostics]]. See also: [[Formula syntax|Syntax]], [[Formula functions|Functions]].
+Formula usage: [[user diagnostics|User diagnostics]], [[collision diagnostics|Collision diagnostics]], [[project parameter diagnostics|Project parameter diagnostics]]. See also: [[Syntax|Formula syntax]], [[Functions|Formula functions]].

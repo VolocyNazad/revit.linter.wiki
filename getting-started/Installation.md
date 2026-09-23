@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Установка|Русский]]
+> Language: **English** · [[Русский|Установка]]
 
 ## Windows
 
@@ -18,6 +18,6 @@ Ready-made installers are provided for Revit 2021, 2023, and 2025.
 
 - If the **Volocy** tab is missing, close every Revit process and run the installer again.
 - Make sure the installer version matches the Revit version you opened.
-- If a panel is hidden, use the [[Ribbon buttons|ribbon buttons]] to show it again.
+- If a panel is hidden, use the [[ribbon buttons|Ribbon buttons]] to show it again.
 
-[[Quick start|Continue to Quick start →]]
+[[Continue to Quick start →|Quick start]]

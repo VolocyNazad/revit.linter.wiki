@@ -2,9 +2,9 @@
 lang: en
 ---
 
-> Language: **English** · [[Пользовательские проверки|Русский]]
+> Language: **English** · [[Русский|Пользовательские проверки]]
 
-The list and behavior of diagnostics is defined through a configuration file with a `.yaml` extension, which in turn must be located at the [[Diagnostic configuration path convention|path]] specified by the convention. The file must be named `config.yaml`.
+The list and behavior of diagnostics is defined through a configuration file with a `.yaml` extension, which in turn must be located at the [[path|Diagnostic configuration path convention]] specified by the convention. The file must be named `config.yaml`.
 
 Ready-made file: [config.yaml](../../examples/configuration/config.yaml).
 
@@ -42,13 +42,13 @@ Ready-made file: [config.yaml](../../examples/configuration/config.yaml).
 | `code`                | string           | `string`            | `-`                              | Unique identifier of the diagnostic                                                                                     |
 | `description`         | string           | `string`            | `-`                              | Description of the diagnostic                                                                                                     |
 | `message`             | string           | `string`            | `-`                              | Error message template. Available variables: `{elementName}`, `{elementId}`, `{duration}`                        |
-| `severity`            | enum     | `string`            | `-`                              | [[Diagnostic severity\|Severity level]] <br>(default: `Message`) (optional)                           |
+| `severity`            | enum     | `string`            | `-`                              | [[Severity level|Diagnostic severity]] <br>(default: `Message`) (optional)                           |
 | `isActive`            | boolean | `bool`              | `-`                              | Whether the diagnostic is active (default: `true`) (optional)                                                           |
-| `isObsolete`          | boolean | `bool`              | `-`                              | [[Obsolete diagnostic\|Whether the diagnostic is obsolete]] (default: `false`) (optional)                                |
-| `obsoleteDescription` | string           | `string`            | `-`                              | [[Obsolete diagnostic\|Description of the reason for obsolescence]] (shown when `isObsolete: true`) (optional) |
-| `takeDocument`        | string           | `string`            | `bool`                           | Document filtering [[syntax/Formula syntax\|formula]]                                                              |
-| `take`                | string           | `string`            | `ElementFilter`                  | [[syntax/Formula Revit\|Element filtering formula]]                                                                |
-| `check`               | string           | `string`            | `bool`                           | [[syntax/Formula syntax\|Element check formula]]; if the result is `true`, the element is considered valid               |
+| `isObsolete`          | boolean | `bool`              | `-`                              | [[Whether the diagnostic is obsolete|Obsolete diagnostic]] (default: `false`) (optional)                                |
+| `obsoleteDescription` | string           | `string`            | `-`                              | [[Description of the reason for obsolescence|Obsolete diagnostic]] (shown when `isObsolete: true`) (optional) |
+| `takeDocument`        | string           | `string`            | `bool`                           | Document filtering [[formula|Formula syntax]]                                                              |
+| `take`                | string           | `string`            | `ElementFilter`                  | [[Element filtering formula|Formula Revit]]                                                                |
+| `check`               | string           | `string`            | `bool`                           | [[Element check formula|Formula syntax]]; if the result is `true`, the element is considered valid               |
 
 
 ---

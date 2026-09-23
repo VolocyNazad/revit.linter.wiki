@@ -2,9 +2,9 @@
 lang: en
 ---
 
-> Language: **English** · [[Обзор диагностики|Русский]]
+> Language: **English** · [[Русский|Обзор диагностики]]
 
-- [[Diagnostic modules|Modules]]
-- [[Diagnostic conventions|Conventions]]
-- [[Diagnostic types by target|Diagnostic types]]
+- [[Modules|Diagnostic modules]]
+- [[Conventions|Diagnostic conventions]]
+- [[Diagnostic types|Diagnostic types by target]]
 - [[Diagnostic parameters|Diagnostic parameters]]

@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Соглашения диагностики|Русский]]
+> Language: **English** · [[Русский|Соглашения диагностики]]
 
 **Identifier convention:**
 `SYST` — system diagnostics, `SHRD` — shared element diagnostics, `ARCH` — architectural diagnostics, `DOC` — diagnostics related to the document as a whole.

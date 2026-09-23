@@ -7,7 +7,7 @@ tags:
 lang: en
 ---
 
-> Language: **English** · [[Синтаксис формул|Русский]]
+> Language: **English** · [[Русский|Синтаксис формул]]
 
 ## Values
 
@@ -58,4 +58,4 @@ Numbers in `==` and `!=` are compared with a tolerance of about `1e-9`. The `&` 
 > [!note]
 > Division follows `double` behavior: for example, `1 / 0` returns positive infinity.
 
-Formula usage: [[User diagnostics|user diagnostics]], [[Collision diagnostics|collision diagnostics]], [[Project parameter diagnostics|project parameter diagnostics]]. See also: [[Formula functions|Functions]], [[Formula Revit|Revit objects]].
+Formula usage: [[user diagnostics|User diagnostics]], [[collision diagnostics|Collision diagnostics]], [[project parameter diagnostics|Project parameter diagnostics]]. See also: [[Functions|Formula functions]], [[Revit objects|Formula Revit]].

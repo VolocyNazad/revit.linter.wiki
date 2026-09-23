@@ -2,6 +2,6 @@
 lang: en
 ---
 
-> Language: **English** · [[Панель результатов исправлений|Русский]]
+> Language: **English** · [[Русский|Панель результатов исправлений]]
 
 Panel with the results of fix execution

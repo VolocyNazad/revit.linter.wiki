@@ -6,7 +6,7 @@ tags:
 lang: ru
 ---
 
-> Язык: [[Formula Revit|English]] · **Русский**
+> Язык: [[English|Formula Revit]] · **Русский**
 
 ## Свойства и методы
 
