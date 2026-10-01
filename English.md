@@ -29,6 +29,7 @@ Revit Linter helps designers and BIM teams find model problems before they affec
 *   \[\[Configure project parameter checks|Project parameter diagnostics]]
 *   \[\[Write a formula|Formula syntax]]
 *   \[\[Format a diagnostic message|Diagnostic message placeholders]]
+*   \[\[Inspect logs and troubleshoot a problem|Troubleshooting]]
 
 ## Reference
 

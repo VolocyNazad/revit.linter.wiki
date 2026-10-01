@@ -53,7 +53,7 @@ Ready-made file: [parameter-element.config.yaml](../../examples/configuration/pa
 | `isObsolete`          | boolean | `bool`              | `-`                              | [[Whether the diagnostic is obsolete|Obsolete diagnostic]] (default: `false`) (optional)                                |
 | `obsoleteDescription` | string           | `string`            | `-`                              | [[Description of the reason for obsolescence|Obsolete diagnostic]] (shown when `isObsolete: true`) (optional) |
 | `isActive`            | boolean | `bool`              | `-`                              | Whether the diagnostic is active (default: `true`) (optional)                                                           |
-| `take`                | string           | `string`            | `bool`                           | Document filtering [[formula|Formula syntax]]                                                              |
+| `take`                | string           | `string`            | `bool`                           | [[Document filtering formula|Formula syntax]]                                                              |
 | `parameters`          | list           | `array`             | `-`                              | The list of project parameters to check                                                                                |
 
 ---
@@ -68,6 +68,15 @@ Ready-made file: [parameter-element.config.yaml](../../examples/configuration/pa
 |`isInstance`|boolean|`bool`|`-`|Whether the parameter should be an instance parameter (true) or a type parameter (false)|
 |`categories`|list|`array`|`-`|Expected list of categories the parameter applies to (by ID or built-in names)|
 |`allowVaryBetweenGroups`|boolean|`bool`|`-`|Whether the parameter is allowed to vary between groups|
+
+---
+
+**`group` format by Revit version:**
+
+- Revit 2021–2023: a `BuiltInParameterGroup` name such as `PG_TEXT`, or its numeric identifier.
+- Revit 2024 and newer: the complete `ForgeTypeId`, for example `autodesk.parameter.group:text-1.0.0`.
+
+The formats are intentionally version-specific. Store each configuration in the folder for its Revit version.
 
 ---
 

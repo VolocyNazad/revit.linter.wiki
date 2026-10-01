@@ -46,9 +46,10 @@ Ready-made file: [config.yaml](../../examples/configuration/config.yaml).
 | `isActive`            | boolean | `bool`              | `-`                              | Whether the diagnostic is active (default: `true`) (optional)                                                           |
 | `isObsolete`          | boolean | `bool`              | `-`                              | [[Whether the diagnostic is obsolete|Obsolete diagnostic]] (default: `false`) (optional)                                |
 | `obsoleteDescription` | string           | `string`            | `-`                              | [[Description of the reason for obsolescence|Obsolete diagnostic]] (shown when `isObsolete: true`) (optional) |
-| `takeDocument`        | string           | `string`            | `bool`                           | Document filtering [[formula|Formula syntax]]                                                              |
+| `takeDocument`        | string           | `string`            | `bool`                           | [[Document filtering formula|Formula syntax]]                                                              |
 | `take`                | string           | `string`            | `ElementFilter`                  | [[Element filtering formula|Formula Revit]]                                                                |
 | `check`               | string           | `string`            | `bool`                           | [[Element check formula|Formula syntax]]; if the result is `true`, the element is considered valid               |
+| `fixes`               | sequence         | `-`                 | `-`                              | Optional [[Fix pipelines]] offered for invalid elements. |
 
 
 ---
@@ -57,3 +58,7 @@ Ready-made file: [config.yaml](../../examples/configuration/config.yaml).
 - If the `severity` field is not specified, it defaults to `Message`
 - If the `isActive` field is not specified, it defaults to `true`
 - If the `isObsolete` field is not specified, it defaults to `false`
+
+> **Note:** If `config.yaml` cannot be parsed, its diagnostic list is treated as empty instead of keeping previously loaded rules. Revit Linter reports the configuration error in the UI and writes the exception and configuration path to the application log.
+
+> **Note:** If `takeDocument`, `take`, or `check` cannot be compiled, the rule cannot perform that stage. The warning in the application log includes the rejected formula text so the failing expression can be identified.

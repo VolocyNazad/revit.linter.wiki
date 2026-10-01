@@ -13,10 +13,14 @@ lang: en
 
 Revit normally docks the panels at the bottom of the window. You can move, resize, or float them like other [[dockable panes|Dockable panes]].
 
+> **Note:** The eye action frames or otherwise visualizes the finding in the active Revit view; it does not guarantee keyboard focus. Clicking the same active visualization again restores the previous view state.
+
 ## Next steps
 
 - [[Open the configuration folder|Diagnostic configuration path button]]
 - [[Add a user diagnostic|User diagnostics]]
 - [[Add collision checks|Collision diagnostics]]
+- [[Add project parameter checks|Project parameter diagnostics]]
+- [[Troubleshoot a configuration or report action|Troubleshooting]]
 
 [[← Home|Home]]

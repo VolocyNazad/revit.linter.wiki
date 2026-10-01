@@ -10,9 +10,9 @@ The files next to this page are reference templates stored with the documentatio
 
 Templates are provided for three configurable modules:
 
-- `config.yaml` — user element diagnostics;
-- `collision.config.yaml` — collision diagnostics;
-- `parameter-element.config.yaml` — project parameter diagnostics.
+- [`config.yaml`](config.yaml) — [[user element diagnostics|User diagnostics]];
+- [`collision.config.yaml`](collision.config.yaml) — [[collision diagnostics|Collision diagnostics]];
+- [`parameter-element.config.yaml`](parameter-element.config.yaml) — [[project parameter diagnostics|Project parameter diagnostics]].
 
 ## Working configuration
 

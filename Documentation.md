@@ -16,6 +16,7 @@ aliases:
 *   \[\[Installation|Installation]]
 *   \[\[Quick start|Quick start]]
 *   \[\[Configuration folders|Diagnostic configuration path convention]]
+*   \[\[Troubleshooting and logs|Troubleshooting]]
 
 ## Configure diagnostics
 
