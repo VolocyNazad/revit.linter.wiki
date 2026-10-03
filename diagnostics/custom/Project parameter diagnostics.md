@@ -21,18 +21,19 @@ Ready-made file: [parameter-element.config.yaml](../../examples/configuration/pa
   parameters:
     - guid: "dd002437-b54b-41b5-9142-71704a513ef3"
       name: "CUBE_ID"
-      group: "PG_TEXT"
+      # Revit 2024 and newer. For Revit 2021-2023 use a BuiltInParameterGroup name such as "PG_TEXT".
+      group: "autodesk.parameter.group:text-1.0.0"
       isInstance: true
       categories: ["OST_DuctCurves"]
       allowVaryBetweenGroups: true
     - guid: "2f60ce79-f71b-4b1e-9b74-7ce425cf3cec"
       name: "CUBE_Зависимости"
-      group: "PG_TEXT"
+      group: "autodesk.parameter.group:text-1.0.0"
       isInstance: true
       categories: ["-2008000"]
       allowVaryBetweenGroups: true
     - name: "Какой-то параметр"
-      group: "PG_TEXT"
+      group: "autodesk.parameter.group:text-1.0.0"
       isInstance: true
       categories: ["-2008000"]
       allowVaryBetweenGroups: true
@@ -77,6 +78,8 @@ Ready-made file: [parameter-element.config.yaml](../../examples/configuration/pa
 - Revit 2024 and newer: the complete `ForgeTypeId`, for example `autodesk.parameter.group:text-1.0.0`.
 
 The formats are intentionally version-specific. Store each configuration in the folder for its Revit version.
+
+**Validation on load:** each rule is checked when the file is loaded. A rule with an unknown category, a `group` that is not valid for the running Revit version, an invalid `guid`, or a missing `code`, `take`, `parameters`, `name` or `categories` is skipped, and a message names the rule, the parameter and the rejected value. The other rules stay in use. Fix the file and save it to reload the rules.
 
 ---
 

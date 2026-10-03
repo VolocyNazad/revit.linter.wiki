@@ -6,7 +6,7 @@ lang: en
 
 Revit Linter stores YAML configuration separately for each installed Revit version.
 
-1. Use the [[configuration folder button|Diagnostic configuration path button]] on the **Volocy** tab.
+1. Use the [[configuration folder button|Diagnostic configuration path button]] on the **Diagnostics** tab.
 2. Open the folder for the Revit version you are currently running.
 3. Start from one of the [[configuration examples|Configuration examples]].
 4. Save the YAML file with the required module filename.

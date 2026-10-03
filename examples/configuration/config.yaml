@@ -1,12 +1,91 @@
+# User element diagnostics. Copy this file to the configuration folder as config.yaml.
+# An element is valid when "check" returns true; every other selected element becomes a finding.
+# Parameters are referenced by BuiltInParameter name, so the rules work in any Revit language.
+
 - code: "CSTM001"
-  description: "custom"
-  message: "For the element named '{elementName}' with identifier '{elementId}', the 'Марка' and/or 'Комментарии' parameters are incorrectly set. Execution time '{duration}' ms."
-  isObsolete: true
+  description: "Generic model instances"
+  message: "'{elementName}' ({elementId}) is a generic model. Move it to a proper category or add it to the ignore list."
+  severity: "Message"
   takeDocument: "!property('IsFamilyDocument')"
-  take: "instance and builtincategory('OST_Walls')"
-  check: "parameter(me, 'Комментарии') == 'Ура!' & parameter(me, 'Марка') == 'Ура!'"
+  take: "instance and builtincategory('OST_GenericModel')"
+  check: "isnull(property('Id'))"
+  visualizations:
+    - name: "Show and select"
+      steps:
+        - type: "Show"
+          elementSets: ["Target"]
+        - type: "Select"
+          elementSets: ["Target"]
+
+- code: "CSTM101"
+  description: "Ducts and pipes without a system"
+  message: "'{elementName}' ({elementId}) is not assigned to a system."
+  severity: "Warning"
+  takeDocument: "!property('IsFamilyDocument')"
+  take: "instance and (builtincategory('OST_DuctCurves') or builtincategory('OST_PipeCurves'))"
+  check: "!isnullorempty(parameter(me, 'RBS_SYSTEM_NAME_PARAM'))"
+  visualizations:
+    - name: "Show and select"
+      steps:
+        - type: "Show"
+          elementSets: ["Target"]
+        - type: "Select"
+          elementSets: ["Target"]
+
+- code: "CSTM201"
+  description: "Doors and windows without a mark"
+  message: "'{elementName}' ({elementId}) has an empty mark."
+  severity: "Warning"
+  takeDocument: "!property('IsFamilyDocument')"
+  take: "instance and (builtincategory('OST_Doors') or builtincategory('OST_Windows'))"
+  check: "!isnullorempty(parameter(me, 'ALL_MODEL_MARK'))"
+  visualizations:
+    - name: "Show and select"
+      steps:
+        - type: "Show"
+          elementSets: ["Target"]
+        - type: "Select"
+          elementSets: ["Target"]
+
+- code: "CSTM202"
+  description: "Mirrored doors"
+  message: "Door '{elementName}' ({elementId}) is mirrored: its handing differs from the family."
+  severity: "Warning"
+  takeDocument: "!property('IsFamilyDocument')"
+  take: "instance and builtincategory('OST_Doors')"
+  check: "!property('Mirrored')"
+  visualizations:
+    - name: "Show and select"
+      steps:
+        - type: "Show"
+          elementSets: ["Target"]
+        - type: "Select"
+          elementSets: ["Target"]
+
+- code: "CSTM203"
+  description: "Rooms without a meaningful name"
+  message: "Room '{elementName}' ({elementId}) has an empty or default name."
+  severity: "Warning"
+  takeDocument: "!property('IsFamilyDocument')"
+  take: "room"
+  check: "!isnullorempty(parameter(me, 'ROOM_NAME')) & parameter(me, 'ROOM_NAME') != 'Room' & parameter(me, 'ROOM_NAME') != 'Помещение'"
+  visualizations:
+    - name: "Show and select"
+      steps:
+        - type: "Show"
+          elementSets: ["Target"]
+        - type: "Select"
+          elementSets: ["Target"]
+
+- code: "CSTM204"
+  description: "Unplaced rooms"
+  message: "Room '{elementName}' ({elementId}) is not placed in the model."
+  severity: "Message"
+  takeDocument: "!property('IsFamilyDocument')"
+  take: "room"
+  check: "!isnull(property('Location'))"
   fixes:
-    - name: "Delete"
+    - name: "Delete unplaced room"
       steps:
         - type: "Delete"
           elementSets: ["Target"]
@@ -16,46 +95,4 @@
         - type: "Show"
           elementSets: ["Target"]
         - type: "Select"
-          elementSets: ["Target"]
-- code: "CSTM002"
-  description: "custom"
-  message: "For the element named '{elementName}' with identifier '{elementId}', the name is incorrectly set."
-  severity: "Message"
-  isActive: false
-  isObsolete: true
-  obsoleteDescription: "Some text describing the reason the check is obsolete"
-  takeDocument: "true"
-  take: "instance and builtincategory('OST_Walls')"
-  check: "property('Name') == '1'"
-- code: "CSTM003"
-  description: "custom"
-  message: "Element named '{elementName}' with identifier '{elementId}'."
-  severity: "Message"
-  isActive: false
-  isObsolete: true
-  obsoleteDescription: "Some text describing the reason the check is obsolete"
-  takeDocument: "true"
-  take: "instance and class('FamilyInstance')"
-  check: "property('SuperComponent') == null"
-- code: "CSTM004"
-  description: "custom"
-  message: "Element named '{elementName}' with identifier '{elementId}'."
-  severity: "Message"
-  isActive: false
-  isObsolete: true
-  obsoleteDescription: "Some text describing the reason the check is obsolete"
-  takeDocument: "true"
-  take: "instance and class('FamilyInstance')"
-  check: "property('Mirrored') == true"
-- code: "FIXTEST001"
-  description: "Safe test for the Delete fix pipeline"
-  message: "The test wall named '{elementName}' with identifier '{elementId}' can be deleted."
-  severity: "Message"
-  takeDocument: "!property('IsFamilyDocument')"
-  take: "instance and builtincategory('OST_Walls')"
-  check: "parameter(me, 'Комментарии') != 'FIX_TEST'"
-  fixes:
-    - name: "Delete"
-      steps:
-        - type: "Delete"
           elementSets: ["Target"]
