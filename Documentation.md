@@ -15,12 +15,15 @@ aliases:
 
 *   \[\[Installation|Installation]]
 *   \[\[Quick start|Quick start]]
+*   \[\[Practical tour|Practical tour]]
+*   \[\[Create your first rule|Create your first rule]]
 *   \[\[Configuration folders|Diagnostic configuration path convention]]
 *   \[\[Troubleshooting and logs|Troubleshooting]]
 
 ## Configure diagnostics
 
 *   \[\[Diagnostics overview|Diagnostics overview]]
+*   \[\[Built-in diagnostics and user rules|Built-in diagnostics and user rules]]
 *   \[\[Available modules|Diagnostic modules]]
 *   \[\[Common parameters|Diagnostic parameters]]
 *   \[\[User diagnostics|User diagnostics]]
