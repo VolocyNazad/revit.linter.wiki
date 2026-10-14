@@ -42,6 +42,7 @@ aliases:
 *   \[\[Diagnostics list|Diagnostics pane]]
 *   \[\[Diagnostic results|Diagnostic reports pane]]
 *   \[\[Fix results|Fix reports pane]]
+*   \[\[Ignore list|Ignoring pane]]
 
 ## Related reference
 
