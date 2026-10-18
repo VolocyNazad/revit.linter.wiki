@@ -25,5 +25,6 @@ lang: en
 - [[Conventions|Diagnostic conventions]]
 - [[Diagnostic types|Diagnostic types by target]]
 - [[Diagnostic parameters|Diagnostic parameters]]
+- [[Tags|Diagnostic tags]]
 
 [[← Home|English]]

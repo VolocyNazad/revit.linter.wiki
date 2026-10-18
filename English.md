@@ -39,6 +39,7 @@ Revit Linter helps designers and BIM teams find model problems before they affec
 *   \[\[Diagnostic modules|Diagnostic modules]]
 *   \[\[Diagnostic parameters|Diagnostic parameters]]
 *   \[\[Severity levels|Diagnostic severity]]
+*   \[\[Diagnostic tags|Diagnostic tags]]
 *   \[\[User interface|User interface]]
 
 \[\[← Choose language|Home]]

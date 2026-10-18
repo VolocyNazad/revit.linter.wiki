@@ -26,6 +26,7 @@ aliases:
 *   \[\[Built-in diagnostics and user rules|Built-in diagnostics and user rules]]
 *   \[\[Available modules|Diagnostic modules]]
 *   \[\[Common parameters|Diagnostic parameters]]
+*   \[\[Diagnostic tags|Diagnostic tags]]
 *   \[\[User diagnostics|User diagnostics]]
 *   \[\[Collision diagnostics|Collision diagnostics]]
 *   \[\[Project parameter diagnostics|Project parameter diagnostics]]
