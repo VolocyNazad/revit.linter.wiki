@@ -18,6 +18,8 @@ aliases:
 *   \[\[Practical tour|Practical tour]]
 *   \[\[Create your first rule|Create your first rule]]
 *   \[\[Configuration folders|Diagnostic configuration path convention]]
+*   \[\[Configuration file|Configuration file]]
+*   \[\[Migrating configuration|Migrating configuration]]
 *   \[\[Troubleshooting and logs|Troubleshooting]]
 
 ## Configure diagnostics
