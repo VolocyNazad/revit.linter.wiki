@@ -11,27 +11,29 @@ aliases:
 
 > Language: **English** · \[\[Русский|Документация]]
 
+Every user page, grouped by task. Start with Installation or Quick start.
+
 ## Getting started
 
-*   \[\[Installation|Installation]]
-*   \[\[Quick start|Quick start]]
-*   \[\[Practical tour|Practical tour]]
-*   \[\[Create your first rule|Create your first rule]]
-*   \[\[Configuration folders|Diagnostic configuration path convention]]
-*   \[\[Configuration file|Configuration file]]
-*   \[\[Migrating configuration|Migrating configuration]]
+*   \[\[Installation]]
+*   \[\[Quick start]]
+*   \[\[Practical tour]]
+*   \[\[Create your first rule]]
+*   \[\[Configuration folders|Configuration file locations]]
+*   \[\[Configuration file]]
+*   \[\[Configuration setup]]
+*   \[\[Migrating configuration]]
 *   \[\[Troubleshooting and logs|Troubleshooting]]
 
-## Configure diagnostics
+## Configure checks
 
-*   \[\[Diagnostics overview|Diagnostics overview]]
-*   \[\[Built-in diagnostics and user rules|Built-in diagnostics and user rules]]
-*   \[\[Available modules|Diagnostic modules]]
-*   \[\[Common parameters|Diagnostic parameters]]
-*   \[\[Diagnostic tags|Diagnostic tags]]
-*   \[\[User diagnostics|User diagnostics]]
-*   \[\[Collision diagnostics|Collision diagnostics]]
-*   \[\[Project parameter diagnostics|Project parameter diagnostics]]
+*   \[\[Checks overview]]
+*   \[\[Built-in checks and user rules]]
+*   \[\[Common parameters|Check parameters]]
+*   \[\[Check tags]]
+*   \[\[User checks]]
+*   \[\[Collision checks]]
+*   \[\[Project parameter checks]]
 
 ## Formula reference
 
@@ -41,17 +43,18 @@ aliases:
 
 ## Interface and results
 
-*   \[\[User interface|User interface]]
-*   \[\[Diagnostics list|Diagnostics pane]]
-*   \[\[Diagnostic results|Diagnostic reports pane]]
-*   \[\[Fix results|Fix reports pane]]
+*   \[\[User interface]]
+*   \[\[Features still in development|Experimental features]]
+*   \[\[Diagnostic list|Diagnostic list pane]]
+*   \[\[Warnings|Warnings pane]]
+*   \[\[Fix list|Fix reports pane]]
 *   \[\[Ignore list|Ignoring pane]]
 
 ## Related reference
 
-*   \[\[Diagnostic target types|Diagnostic types by target]]
-*   \[\[Severity levels|Diagnostic severity]]
-*   \[\[Message placeholders|Diagnostic message placeholders]]
-*   \[\[Obsolete diagnostics|Obsolete diagnostic]]
+*   \[\[Check target types|Check types by target]]
+*   \[\[Severity levels]]
+*   \[\[Message placeholders]]
+*   \[\[Obsolete checks]]
 
-\[\[← Home|Home]]
+\[\[← Home|English]]

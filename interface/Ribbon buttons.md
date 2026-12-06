@@ -2,17 +2,26 @@
 lang: en
 ---
 
-> Language: **English** · [[Русский|Кнопки ленты]]
+> [[Documentation index|Documentation]] · Language: **English** · [[Русский|Кнопки ленты]]
 
-The **Diagnostics** ribbon tab contains commands for showing Revit Linter panels and reaching the project community pages.
+The **Diagnostics** ribbon tab groups its commands into three panels.
+
+**Panes** shows or hides the Revit Linter dockable panes.
+
+**Getting started** opens the welcome window, continues the practical tour and opens the prepared tutorial project.
+
+**Help** opens the [[settings|Settings]], checks for updates, and opens the support and sponsorship pages.
 
 - [[Show/Hide panes button|Show or hide panes button]]
-- [[Getting started button|Getting started button]]
+- [[Getting started button]]
 - [[Practical tour button|Practical tour]]
-- [[Check for updates button|Check for updates button]]
-- [[Support button|Support button]]
-- [[Sponsor button|Sponsor button]]
+- [[Settings]]
+- [[Check for updates button]]
+- [[Support button]]
+- [[Sponsor button]]
 
 Press **F1** while the pointer is over a button to open its documentation page in the default browser.
 
 [[← User interface|User interface]]
+
+[[← Documentation index|Documentation]]

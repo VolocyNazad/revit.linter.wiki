@@ -8,38 +8,38 @@ tags:
 
 ***
 
-> Language: **English** · \[\[Русский|Русский]]
+> \[\[Documentation index|Documentation]] · Language: **English** · \[\[Русский]]
 
 # Revit Linter
 
-Revit Linter helps designers and BIM teams find model problems before they affect documentation, coordination, or data quality.
+Revit Linter helps designers and BIM specialists check models and families, find and fix errors, and improve the quality of models and families.
 
 ## Start here
 
 1.  \[\[Install Revit Linter|Installation]].
-2.  Follow the \[\[quick start|Quick start]] to run the first check.
-3.  Use the \[\[Practical tour]] if you want guidance inside Revit.
-4.  Open \[\[Diagnostics|Diagnostics pane]] to choose which checks are active.
-5.  Review findings in \[\[Diagnostic results|Diagnostic reports pane]].
+2.  Follow the \[\[quick start|Quick start]] to start checking your projects.
+3.  We recommend taking the \[\[Practical tour]] inside Revit.
+4.  Open \[\[Diagnostic list|Diagnostic list pane]] to manage checks.
+5.  See the check results in the \[\[Warnings|Warnings pane]].
 
 ## Common tasks
 
-*   \[\[Open the configuration folder|Diagnostic configuration path button]]
-*   \[\[Choose between built-in diagnostics and user rules|Built-in diagnostics and user rules]]
+*   \[\[Open the configuration folder|Configuration folder button]]
+*   \[\[Try the features still in development|Experimental features]]
+*   \[\[Choose between built-in checks and user rules|Built-in checks and user rules]]
 *   \[\[Create your first rule]]
-*   \[\[Configure collision checks|Collision diagnostics]]
-*   \[\[Configure project parameter checks|Project parameter diagnostics]]
+*   \[\[Configure collision checks|Collision checks]]
+*   \[\[Configure project parameter checks|Project parameter checks]]
 *   \[\[Write a formula|Formula syntax]]
-*   \[\[Format a diagnostic message|Diagnostic message placeholders]]
+*   \[\[Format a check message|Message placeholders]]
 *   \[\[Inspect logs and troubleshoot a problem|Troubleshooting]]
 
 ## Reference
 
 *   \[\[Documentation index|Documentation]]
-*   \[\[Diagnostic modules|Diagnostic modules]]
-*   \[\[Diagnostic parameters|Diagnostic parameters]]
-*   \[\[Severity levels|Diagnostic severity]]
-*   \[\[Diagnostic tags|Diagnostic tags]]
-*   \[\[User interface|User interface]]
+*   \[\[Check parameters]]
+*   \[\[Severity levels]]
+*   \[\[Check tags]]
+*   \[\[User interface]]
 
-\[\[← Choose language|Home]]
+\[\[← Documentation index|Documentation]]

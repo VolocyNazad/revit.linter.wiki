@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Русский|Быстрый старт]]
+> [[Documentation index|Documentation]] · Language: **English** · [[Русский|Быстрый старт]]
 
 # Quick start
 
@@ -12,11 +12,11 @@ The normal workflow is:
 
 ## A document is already open
 
-1. On the **Diagnostics** ribbon tab, open [[Diagnostics|Diagnostics pane]] and [[Diagnostic results|Diagnostic reports pane]].
-2. In **Diagnostics**, select the checks that fit the model. Start with [[built-in diagnostics|Built-in diagnostics and user rules]]; they need no configuration.
-3. In **Diagnostic results**, select the active document and press **Run**.
+1. On the **Diagnostics** ribbon tab, open [[Diagnostic list|Diagnostic list pane]] and [[Warnings|Warnings pane]].
+2. In [[Diagnostic list|Diagnostic list pane]], select the checks that fit the model. Start with [[built-in checks|Built-in checks and user rules]]; they need no configuration.
+3. In [[Warnings|Warnings pane]], select the active document and press **Run**.
 4. Select a finding, read its message, and use **Show** to locate the affected element.
-5. Apply a suggested fix only after reviewing the confirmation. Export the displayed findings when you need a shareable report.
+5. Apply a suggested fix after reviewing what it changes. A fix that writes or deletes a file outside the document, or keeps one of several equal elements, asks for confirmation first. Export the displayed findings when you need a shareable report.
 
 ## No document is open
 
@@ -34,9 +34,9 @@ Revit normally docks the panels at the bottom of the window. You can move, resiz
 ## Next steps
 
 - [[Create your first rule]]
-- [[Open the configuration folder|Diagnostic configuration path button]]
-- [[Add collision checks|Collision diagnostics]]
-- [[Add project parameter checks|Project parameter diagnostics]]
+- [[Open the configuration folder|Configuration folder button]]
+- [[Add collision checks|Collision checks]]
+- [[Add project parameter checks|Project parameter checks]]
 - [[Troubleshoot a configuration or report action|Troubleshooting]]
 
-[[← Home|Home]]
+[[← Documentation index|Documentation]]

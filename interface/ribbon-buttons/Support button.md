@@ -2,7 +2,7 @@
 lang: en
 ---
 
-> Language: **English** · [[Русский|Кнопка поддержки]]
+> [[Documentation index|Documentation]] · Language: **English** · [[Русский|Кнопка поддержки]]
 
 # Support button
 
@@ -12,3 +12,5 @@ The **Support** button opens the [Revit Linter issue tracker](https://github.com
 > Opening the page does not depend on the active Revit document and does not modify the model. If Windows cannot start the default browser, Revit Linter records the failure in its log and displays an error message.
 
 [[← Ribbon buttons|Ribbon buttons]]
+
+[[← Documentation index|Documentation]]
