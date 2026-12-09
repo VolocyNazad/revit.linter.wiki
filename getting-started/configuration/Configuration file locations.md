@@ -4,14 +4,12 @@ lang: en
 
 > [[Documentation index|Documentation]] · Language: **English** · [[Русский|Размещение файлов конфигурации]]
 
-Configurations are stored separately for each Revit version:
-
-See [[configuration paths for supported Revit versions|Configuration path]].
+Revit Linter keeps a separate configuration folder for each Revit version. The paths are on [[Configuration path]].
 
 Example for Revit 2021:
 
 `C:\Users\Owner\Documents\Revit Linter\2021\`
 
-Use the [[configuration folder button|Configuration folder button]] to open the correct directory from Revit.
+To open the configuration folder from Revit, use the [[configuration folder button|Configuration folder button]].
 
 [[← Documentation index|Documentation]]

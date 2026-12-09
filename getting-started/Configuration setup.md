@@ -4,14 +4,14 @@ lang: en
 
 > [[Documentation index|Documentation]] · Language: **English** · [[Русский|Настройка конфигурации]]
 
-Revit Linter stores one `diagnostics.config.yaml` per installed Revit version.
+Revit Linter keeps one `diagnostics.config.yaml` for each installed Revit version.
 
-1. Use the [[configuration folder button|Configuration folder button]] on the Diagnostic list pane.
-2. Open the folder for the Revit version you are currently running.
-3. Start from the [[example configuration|Configuration examples]].
-4. Save the file as `diagnostics.config.yaml`; every rule keeps its `type`.
+1. On the Diagnostic list, press the [[configuration folder button|Configuration folder button]].
+2. Open the folder of the Revit version you use.
+3. Copy the [[example configuration|Configuration examples]] as a starting point.
+4. Save it as `diagnostics.config.yaml`. Each rule keeps its `type`.
 5. Return to Revit and run the checks again.
 
-See [[configuration folder conventions|Configuration file locations]] for the exact location, [[Configuration file]] for the format and [[Migrating configuration]] when you still have the old split files.
+The exact path is on [[Configuration file locations]], the file format is on [[Configuration file]], and the old split files are described in [[Migrating configuration]].
 
 [[← Documentation index|Documentation]]
